@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Business Card</string>
+
+
+    <string name="full_name">Irakli Kereleishvili</string>
+    <string name="title">Goat</string>
+
+
+    <string name="phone">+11 (11) 111 111</string>
+    <string name="social_handle">@keresauketesoa</string>
+    <string name="email">goat@beee.com</string>
+
+    <string name="cd_logo">Profile logo</string>
+    <string name="cd_phone_icon">Phone icon</string>
+    <string name="cd_social_icon">Social media icon</string>
+    <string name="cd_email_icon">Email icon</string>
+</resources>
